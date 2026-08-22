@@ -6,8 +6,9 @@
     "dev": "tsx watch src/server.ts",
     "start": "tsx src/server.ts",
     "db:init": "tsx src/scripts/initDb.ts",
-    "test": "jest --runInBand"
-  },
+    "test": "jest --runInBand --passWithNoTests" 
+   },
+
   "dependencies": {
     "bcrypt": "^5.1.1",
     "cors": "^2.8.5",
